@@ -57,8 +57,8 @@ const Header = () => {
               </Link>
             </li>
             <li>
-              <Link to="/contact" className="text-white text-lg hover:underline" onClick={toggleMenu}>
-                Contact
+              <Link to="/skills" className="text-white text-lg hover:underline" onClick={toggleMenu}>
+                Skills
               </Link>
             </li>
           </ul>

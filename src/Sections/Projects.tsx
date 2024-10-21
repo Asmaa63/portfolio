@@ -8,35 +8,34 @@ const projectsData = [
     githubUrl: "https://github.com/Asmaa63/plantify",
     liveUrl: "https://plantify-7d1k.vercel.app/",
   },
- 
 ];
 
 const Projects = () => {
   return (
-    <section className="py-10">
+    <section className="py-10 bg-gray-100">
       <h2 className="text-3xl font-bold text-center mb-8">My Projects</h2>
-      <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+      <div className="container mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
         {projectsData.map((project, index) => (
           <motion.div
             key={index}
-            className=" bg-white shadow-lg rounded-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300"
+            className="bg-white shadow-lg rounded-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300"
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            whileHover={{ scale: 1.05 }}
+            whileHover={{ scale: 1.03 }}
           >
             <motion.img
               src={project.imageUrl}
               alt={project.title}
-              className="w-full h-64 object-cover"
+              className="w-full h-64 object-contain" 
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8 }}
             />
-            <div className="p-3">
-              <h3 className="text-xl font-bold">{project.title}</h3>
-              <p className="text-gray-600 mt-2">{project.description}</p>
-              <div className="mt-4 flex justify-between">
+            <div className="p-5">
+              <h3 className="text-xl font-bold mb-3">{project.title}</h3>
+              <p className="text-gray-600 mb-4">{project.description}</p>
+              <div className="flex justify-between items-center">
                 <a
                   href={project.githubUrl}
                   className="text-blue-600 hover:underline"
