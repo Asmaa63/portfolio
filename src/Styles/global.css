@@ -1,0 +1,187 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9fafb;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style-type: none;
+}
+
+/* Header styling */
+header {
+  background-color: #1f2937;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header nav ul li a {
+  color: #ffffff;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+header nav ul li a:hover {
+  background-color: #3b82f6;
+}
+
+/* Section titles */
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #1f2937;
+  text-align: center;
+  position: relative;
+}
+
+section h2::after {
+  content: '';
+  width: 50px;
+  height: 3px;
+  background-color: #3b82f6;
+  display: block;
+  margin: 0.5rem auto 0 auto;
+  border-radius: 4px;
+}
+
+/* Home section */
+section.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #7c3aed, #3b82f6);
+}
+
+section.home h1 {
+  font-size: 3.5rem;
+  color: #ffffff;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+section.home p {
+  font-size: 1.2rem;
+  color: #e0e7ff;
+  margin-top: 1rem;
+}
+
+/* Projects section */
+.projects img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.projects img:hover {
+  transform: scale(1.05);
+}
+
+.projects a {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 6px 12px;
+  background-color: #3b82f6;
+  color: #ffffff;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.projects a:hover {
+  background-color: #2563eb;
+}
+
+/* Education and Experience section */
+.education, .experience {
+  margin-bottom: 2rem;
+}
+
+.education h3, .experience h3 {
+  font-size: 1.5rem;
+  color: #1f2937;
+}
+
+.education p, .experience p {
+  font-size: 1rem;
+  color: #4b5563;
+}
+
+/* Skills section */
+.skills ul {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  text-align: center;
+}
+
+.skills ul li {
+  background-color: #f3f4f6;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+/* Certificates section */
+.certificates img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.certificates img:hover {
+  transform: scale(1.05);
+}
+
+/* Buttons and Links */
+button, a {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover, a:hover {
+  transform: translateY(-3px);
+}
+
+button {
+  background-color: #3b82f6;
+  color: #ffffff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #2563eb;
+}
+
+footer {
+  padding: 20px 0;
+  background-color: #1f2937;
+  text-align: center;
+  color: #ffffff;
+}
+
+footer p {
+  font-size: 0.875rem;
+}
