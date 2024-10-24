@@ -2,11 +2,18 @@ import { motion } from "framer-motion";
 
 const projectsData = [
   {
-    title: "Plantify App",
+    title: "Plantify ",
     description: "An app to manage plants...",
     imageUrl: require("../assets/projectsImages/plantify.jpg"),
     githubUrl: "https://github.com/Asmaa63/plantify",
     liveUrl: "https://plantify-7d1k.vercel.app/",
+  },
+  {
+    title: "Mopile App",
+    description: "mobile app template for your business...",
+    imageUrl: require("../assets/projectsImages/Mobile.jpg"),
+    githubUrl: "https://github.com/Asmaa63/Mobile",
+    liveUrl: "https://mobile-teal.vercel.app/#",
   },
 ];
 

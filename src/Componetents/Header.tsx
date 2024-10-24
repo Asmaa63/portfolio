@@ -61,6 +61,11 @@ const Header = () => {
                 Skills
               </Link>
             </li>
+            <li>
+              <Link to="/certificates" className="text-white text-lg hover:underline" onClick={toggleMenu}>
+                Certificate
+              </Link>
+            </li>
           </ul>
         </nav>
       )}
