@@ -10,7 +10,7 @@ const projectsData = [
   },
   {
     title: "Mopile App",
-    description: "mobile app template for your business...",
+    description: "Mobile app for business...",
     imageUrl: require("../assets/projectsImages/Mobile.jpg"),
     githubUrl: "https://github.com/Asmaa63/Mobile",
     liveUrl: "https://mobile-teal.vercel.app/#",

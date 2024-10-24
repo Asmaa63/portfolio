@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 
 const Home = () => {
   const [text, setText] = useState("");
-  const fullText = "Asmaa's Portfolio";
+  const fullText = "Asmaa Sharf";
 
   // Typing effect animation with a blinking cursor
   useEffect(() => {

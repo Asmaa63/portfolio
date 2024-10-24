@@ -39,7 +39,7 @@ const Header = () => {
         </div>
       </div>
       {menuOpen && (
-        <nav className="md:hidden bg-gray-700">
+        <nav className="md:hidden bg-gray-800">
           <ul className="space-y-4 text-center p-4">
             <li>
               <Link to="/" className="text-white text-lg hover:underline" onClick={toggleMenu}>
