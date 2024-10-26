@@ -17,13 +17,8 @@ const About = () => {
           <div className="bg-white p-6 rounded-lg shadow-lg">
             <h3 className="text-2xl font-semibold mb-4">Who I Am</h3>
             <p className="text-gray-700">
-              I'm Asmaa Sharaf Youssef, a passionate React Web Developer from Cairo, Egypt. I have a strong background in
-              building modern, responsive web applications using React and TypeScript. I'm constantly learning and
-              improving my skills, aiming to deliver high-quality code and user-friendly experiences.
-            </p>
-            <p className="text-gray-700 mt-4">
-              My goal is to grow as a developer and contribute to exciting projects that make a positive impact. When I'm
-              not coding, I enjoy exploring new technologies and working on personal projects to sharpen my skills.
+              I am a React Web Developer with 2+ years of experience in crafting responsive, modern applications. Passionate about clean code and user-centric design, making every project impactful. Eager learner,
+              constantly exploring new tech and personal projects to stay ahead in the field.
             </p>
           </div>
 

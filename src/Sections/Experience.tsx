@@ -6,8 +6,7 @@ const experienceData = [
     role: "React Native Developer",
     company: "Proxym Group",
     duration: "August 2024 - October 2024",
-    desc: "Proxym Group is a leading global technology company that provides innovative digital solutions to help businesses accelerate their digital transformation. Founded in 2006, the company operates across various fields including software development, artificial intelligence, the Internet of Things (IoT), and mobile applications. With international branches in countries like Tunisia and Egypt, Proxym Group serves global clients across diverse sectors such as finance, telecommunications, and more. With a team of experts and extensive industry experience, the company is committed to delivering comprehensive technological solutions that meet client needs and enable them to adapt to rapid technological advancements.",
-    description: "Worked on mobile app development using React Native."
+    desc: "Proxym Group is a global technology leader offering digital solutions in software, AI, IoT, and mobile apps, with branches in Tunisia and Egypt. Worked on mobile app development using React Native, supporting clients in their digital transformation across diverse sectors.",
   },
 ];
 
@@ -23,10 +22,10 @@ const Experience = () => {
       <div className="container mx-auto">
         {experienceData.map((exp, index) => (
           <div key={index} className="bg-white p-6 rounded-lg shadow-lg mb-4">
-            <h3 className="text-xl font-semibold">{exp.role} - {exp.duration}</h3>
+            <h3 className="text-xl font-semibold">{exp.role}</h3>
+            <h3 className="text-lg font-semibold">{exp.duration}</h3>
             <p className="text-gray-600">{exp.company}</p>
             <p className="text-gray-600">{exp.desc}</p>
-            <p>{exp.description}</p>
           </div>
         ))}
       </div>
