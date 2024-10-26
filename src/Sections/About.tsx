@@ -1,6 +1,6 @@
 import React from "react";
 import { FaUser, FaBirthdayCake, FaMapMarkerAlt, FaEnvelope, FaPhoneAlt } from "react-icons/fa";
-import { motion } from "framer-motion"; // for animations
+import { motion } from "framer-motion"; 
 
 const About = () => {
   return (
@@ -36,7 +36,7 @@ const About = () => {
               </li>
               <li className="flex items-center">
                 <FaBirthdayCake className="text-pink-500 mr-3" />
-                <span className="text-gray-700">DOB: April 1, 2000</span>
+                <span className="text-gray-700">DOB: March 6, 2002</span>
               </li>
               <li className="flex items-center">
                 <FaMapMarkerAlt className="text-green-500 mr-3" />
@@ -44,7 +44,7 @@ const About = () => {
               </li>
               <li className="flex items-center">
                 <FaEnvelope className="text-red-500 mr-3" />
-                <span className="text-gray-700">Email: Asmaa.Sharaf084@gmail.com</span>
+                <span className="text-gray-700">Email: AsmaaSharaf084@gmail.com</span>
               </li>
               <li className="flex items-center">
                 <FaPhoneAlt className="text-yellow-500 mr-3" />
