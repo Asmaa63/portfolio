@@ -15,6 +15,13 @@ const projectsData = [
     githubUrl: "https://github.com/Asmaa63/Mobile",
     liveUrl: "https://mobile-teal.vercel.app/#",
   },
+  {
+    title: "Weather & Outfits",
+    description: "determined Weather by the location",
+    imageUrl: require("../assets/projectsImages/Weather.png"),
+    githubUrl: "https://github.com/Asmaa63/weather-outfits",
+    liveUrl: "https://weather-outfits-ux3q.vercel.app/",
+  },
 ];
 
 const Projects = () => {

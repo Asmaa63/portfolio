@@ -20,7 +20,11 @@ export const certificatesData = [
   },
   {
     title: "GDSC Front-End Development",
-    imageUrl: require("../assets/certificateimages/mahara-tech-modernjavascript.jpg"),
+    imageUrl: require("../assets/certificateimages/GDSC-FRONT-END.jpg"),
+  },
+  {
+    title: "Proxym-Group Internship",
+    imageUrl: require("../assets/certificateimages/Proxym.jpg"),
   },
 ];
 

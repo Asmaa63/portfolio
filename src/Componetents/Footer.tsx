@@ -7,7 +7,7 @@ const Footer = () => {
         <p>&copy; 2024 Asmaa Sharaf Youssef. All rights reserved.</p>
         <p>
           <a href="https://github.com/Asmaa63" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:underline">GitHub</a> | 
-          <a href="https://linkedin.com/in/asmaa-sharaf2" target="_blank" rel="noopener noreferrer" className="ml-2 text-blue-400 hover:underline">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/asmaa-sharaf-a94203242/" target="_blank" rel="noopener noreferrer" className="ml-2 text-blue-400 hover:underline">LinkedIn</a>
         </p>
       </div>
     </footer>

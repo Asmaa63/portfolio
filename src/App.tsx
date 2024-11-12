@@ -9,6 +9,8 @@ import Certificates from "./Sections/Certificates";
 import About from "./Sections/About";
 import Footer from "./Componetents/Footer";
 import CertificateDetail from "./Sections/CertificateDetail";
+import Services from "./Sections/Services";
+import Contact from "./Sections/Contact";
 
 function App() {
   return (
@@ -20,10 +22,12 @@ function App() {
           <Home/>
           <About/>
           <Education/>
-          <Experience/>
           <Skills/>
+          <Experience/>
+          <Services/>
           <Projects/>
           <Certificates/>
+          <Contact/>
           </>
         } />
         <Route path="/about" element={
@@ -35,6 +39,7 @@ function App() {
         }/>
         <Route path="/projects" element={<Projects />} />
         <Route path="/skills" element={<Skills />} />
+        <Route path="/services" element={<Services/>} />
         <Route path="/certificates" element={<Certificates />} />
         <Route path="/certificates/:id" element={<CertificateDetail/>}/>
       </Routes>

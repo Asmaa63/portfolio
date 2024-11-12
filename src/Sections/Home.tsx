@@ -66,7 +66,7 @@ const Home = () => {
             <a href="https://github.com/Asmaa63" target="_blank" rel="noopener noreferrer">
               <FaGithub className="text-3xl hover:text-gray-300 transition duration-300" />
             </a>
-            <a href="https://linkedin.com/in/asmaa-sharaf2" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/asmaa-sharaf-a94203242/" target="_blank" rel="noopener noreferrer">
               <FaLinkedin className="text-3xl hover:text-gray-300 transition duration-300" />
             </a>
             <a href="https://wa.me/201065307167" target="_blank" rel="noopener noreferrer">
