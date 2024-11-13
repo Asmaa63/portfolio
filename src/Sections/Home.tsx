@@ -1,21 +1,8 @@
 import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin, FaWhatsapp } from "react-icons/fa"; // Import icons
-import { useEffect, useState } from "react";
 
 const Home = () => {
-  const [text, setText] = useState("");
-  const fullText = "Asmaa Sharf";
-
-  // Typing effect animation with a blinking cursor
-  useEffect(() => {
-    let currentIndex = 0;
-    const intervalId = setInterval(() => {
-      setText(fullText.slice(0, currentIndex + 1));
-      currentIndex++;
-      if (currentIndex === fullText.length) clearInterval(intervalId);
-    }, 100);
-    return () => clearInterval(intervalId);
-  }, []);
+  const fullText = "Asmaa Sharaf";
 
   return (
     <section className="relative flex flex-col justify-center items-center h-screen bg-gradient-to-r from-indigo-600 to-purple-600 p-8">
@@ -53,10 +40,7 @@ const Home = () => {
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 1, delay: 0.5 }}
         >
-          <h1 className="text-4xl md:text-7xl font-extrabold">
-            {text}
-            <span className="animate-blink">|</span> {/* Blinking cursor */}
-          </h1>
+          <h1 className="text-4xl md:text-7xl font-extrabold">{fullText}</h1>
           <p className="mt-6 text-xl md:text-2xl font-light">
             Front-End Developer (ReactJs)
           </p>
