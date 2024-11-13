@@ -13,7 +13,7 @@ const Contact = () => {
         {/* Full Name */}
         <div className="flex items-center space-x-3">
           <FaUser className="text-2xl text-blue-500" />
-          <p className="text-lg">Name: Asmaa Sharaf Youssef</p>
+          <p className="text-lg">Name: Asmaa Sharaf Yousef</p>
         </div>
 
         {/* Date of Birth */}
