@@ -30,9 +30,9 @@ const Header = () => {
           <Link to="/skills" className="text-white text-lg hover:underline">
             Skills
           </Link>
-          <Link to="/certificates" className="text-white text-lg hover:underline">
+          {/* <Link to="/certificates" className="text-white text-lg hover:underline">
             Certificates
-          </Link>
+          </Link> */}
         </nav>
         <div className="md:hidden">
           <button onClick={toggleMenu} className="text-white text-lg">
@@ -69,11 +69,11 @@ const Header = () => {
                 Skills
               </Link>
             </li>
-            <li>
+            {/* <li>
               <Link to="/certificates" className="text-white text-lg hover:underline" onClick={toggleMenu}>
                 Certificate
               </Link>
-            </li>
+            </li> */}
           </ul>
         </nav>
       )}

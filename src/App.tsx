@@ -26,7 +26,7 @@ function App() {
           <Experience/>
           <Services/>
           <Projects/>
-          <Certificates/>
+          {/* <Certificates/> */}
           <Contact/>
           </>
         } />
