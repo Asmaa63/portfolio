@@ -43,6 +43,27 @@ const projectsData = [
     githubUrl: "https://github.com/Asmaa63/CODING.git",
     liveUrl: "https://coding-sljc.vercel.app/",
   },
+  {
+    title: "ToDo List",
+    description: "Design ToDo List using JavaScript",
+    imageUrl: require("../assets/projectsImages/ToDo.jpeg"),
+    githubUrl: "https://github.com/Asmaa63/ToDo-List.git",
+    liveUrl: "https://to-do-list-gamma-lovat.vercel.app/",
+  },
+  {
+    title: "CLock",
+    description: "Design Clock using JavaScript",
+    imageUrl: require("../assets/projectsImages/clock.jpeg"),
+    githubUrl: "https://github.com/Asmaa63/Clock.git",
+    liveUrl: "https://asmaa63.github.io/Clock/",
+  },
+  {
+    title: "Calculate",
+    description: "Design Calculate using JavaScript",
+    imageUrl: require("../assets/projectsImages/Calculate.jpeg"),
+    githubUrl: "https://github.com/Asmaa63/cal.git",
+    liveUrl: "https://asmaa63.github.io/cal/",
+  },
 ];
 
 const Projects = () => {
