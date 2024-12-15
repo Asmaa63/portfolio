@@ -3,24 +3,45 @@ import { motion } from "framer-motion";
 const projectsData = [
   {
     title: "Plantify ",
-    description: "An app to manage plants...",
+    description: "An app to manage plants using ReactJs",
     imageUrl: require("../assets/projectsImages/plantify.jpg"),
     githubUrl: "https://github.com/Asmaa63/plantify",
     liveUrl: "https://plantify-7d1k.vercel.app/",
   },
   {
     title: "Mopile App",
-    description: "Mobile app for business...",
+    description: "Simple Design Mobile app using html, css, js",
     imageUrl: require("../assets/projectsImages/Mobile.jpg"),
     githubUrl: "https://github.com/Asmaa63/Mobile",
     liveUrl: "https://mobile-teal.vercel.app/#",
   },
   {
     title: "Weather & Outfits",
-    description: "determined Weather by the location",
+    description: "determined Weather by the location using Redux",
     imageUrl: require("../assets/projectsImages/Weather.png"),
     githubUrl: "https://github.com/Asmaa63/weather-outfits",
     liveUrl: "https://weather-outfits-ux3q.vercel.app/",
+  },
+  {
+    title: "Landing Page",
+    description: "Simple Landing Page built using HTML and CSS.",
+    imageUrl: require("../assets/projectsImages/LandinPage.jpeg"),
+    githubUrl: "https://github.com/Asmaa63/Landing-Page.git",
+    liveUrl: "https://landing-page-q.vercel.app/",
+  },
+  {
+    title: "Interior Design",
+    description: "Project built with HTML, CSS (Tailwind CSS)",
+    imageUrl: require("../assets/projectsImages/InteriorDesign.jpeg"),
+    githubUrl: "https://github.com/Asmaa63/interior-design-landing-page.git",
+    liveUrl: "https://interior-design-landing-page-peach.vercel.app/",
+  },
+  {
+    title: "CODING",
+    description: "Design Project Using Html, Css animation",
+    imageUrl: require("../assets/projectsImages/CODING.jpeg"),
+    githubUrl: "https://github.com/Asmaa63/CODING.git",
+    liveUrl: "https://coding-sljc.vercel.app/",
   },
 ];
 
