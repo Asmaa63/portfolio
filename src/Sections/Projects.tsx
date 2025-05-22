@@ -2,6 +2,13 @@ import { motion } from "framer-motion";
 
 const projectsData = [
   {
+    title: "Carebridge Therapeutics",
+    description: "Serving home health agencies across the greater Chicago area.",
+    imageUrl: require("../assets/projectsImages/carbridge.jpg"),
+    githubUrl: "https://github.com/Asmaa63/CareBridge.git",
+    liveUrl: "https://carebridge-rosy.vercel.app/",
+  },
+  {
     title: "Plantify ",
     description: "An app to manage plants using ReactJs",
     imageUrl: require("../assets/projectsImages/plantify.jpg"),
