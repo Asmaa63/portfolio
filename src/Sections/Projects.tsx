@@ -2,18 +2,18 @@ import { motion } from "framer-motion";
 
 const projectsData = [
   {
-    title: "Travel Website",
-    description: "A multilingual travel website built with Next.js, offering seamless browsing of destinations.",
-    imageUrl: require("../assets/projectsImages/dashbord.png"),
-    githubUrl: "https://github.com/Asmaa63/Travel-Nextjs",
-    liveUrl: "https://travel-nextjs-eight.vercel.app/",
-  },
-  {
     title: "Dashbord",
     description: "E-commerce Admin Dashboard built with Next.js, offering full management of products, orders, customers, and analytics.",
-    imageUrl: require("../assets/projectsImages/Travel.png"), 
+    imageUrl: require("../assets/projectsImages/dashbord.png"), 
     githubUrl: "https://github.com/Asmaa63/ecommerce-dashboard",
     liveUrl: "https://ecommerce-dashboard-cw0d029pb-asmaa-sharafs-projects.vercel.app/register",
+  },
+  {
+    title: "Travel Website",
+    description: "A multilingual travel website built with Next.js, offering seamless browsing of destinations.",
+    imageUrl: require("../assets/projectsImages/Travel.png"),
+    githubUrl: "https://github.com/Asmaa63/Travel-Nextjs",
+    liveUrl: "https://travel-nextjs-eight.vercel.app/",
   },
   {
     title: "Carebridge Therapeutics",
