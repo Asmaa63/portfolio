@@ -60,7 +60,7 @@ const Home = () => {
 
           {/* Download CV Button */}
           <motion.a
-            href={require("./CV/AsmaaSharaf_Frontend_CV.pdf")}
+            href={require("./CV/Asmaa_Sharaf_Frontend_CV.pdf")}
             download
             className="mt-8 inline-block px-6 py-3 bg-gradient-to-r from-white to-indigo-400 text-indigo-600 font-semibold text-lg rounded-full shadow-md hover:from-indigo-100 transition-all duration-300"
             whileHover={{ scale: 1.05 }}
