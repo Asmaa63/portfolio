@@ -6,7 +6,6 @@ import {
   FaEnvelope,
   FaPhone,
   FaUser,
-  FaBirthdayCake,
   FaMapMarkerAlt,
 } from "react-icons/fa";
 import { motion } from "framer-motion";
