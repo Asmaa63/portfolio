@@ -3,46 +3,65 @@ import { motion } from "framer-motion";
 
 const servicesData = [
   {
-    title: "Frontend Development with React",
-    description: "Building responsive and interactive user interfaces using React, ensuring seamless and engaging user experiences.",
-  },
-  {
-    title: "Interactive Web Applications",
-    description: "Creating dynamic web applications that respond to user needs with high performance and responsiveness using React.",
+    title: "Frontend Development (React / Next.js)",
+    description:
+      "Building modern, responsive, and high-performance web applications using React and Next.js, with clean, scalable code and component-based architecture.",
   },
   {
     title: "Responsive Web Design",
-    description: "Developing responsive web pages compatible with various devices, ensuring a comfortable experience for all users.",
+    description:
+      "Creating pixel-perfect layouts optimized for all screen sizes and devices using Tailwind CSS, ensuring a seamless user experience everywhere.",
   },
   {
-    title: "API Integration",
-    description: "Working with APIs to fetch and display data in real-time, enabling easy and dynamic data updates within the app.",
+    title: "API Integration & Data Handling",
+    description:
+      "Connecting applications with REST APIs to display real-time data, handle authentication, and manage CRUD operations efficiently.",
   },
   {
     title: "Performance Optimization",
-    description: "Improving web app performance by minimizing file sizes and enhancing component responsiveness.",
+    description:
+      "Improving website performance through code optimization, lazy loading, and efficient state management for faster load times.",
   },
   {
-    title: "State Management with Redux or Context API",
-    description: "Managing data easily in large applications to enhance performance and maintain clean, scalable code.",
+    title: "State Management (Redux / Context API)",
+    description:
+      "Implementing effective state management strategies for large-scale apps using Redux Toolkit or Context API for smooth and predictable UI updates.",
+  },
+  {
+    title: "Version Control & Collaboration",
+    description:
+      "Utilizing Git and GitHub for source control, ensuring efficient collaboration, and maintaining clean development workflows.",
   },
 ];
 
 const Services = () => {
   return (
-    <motion.section 
-      className="py-10" 
-      initial={{ opacity: 0, y: 50 }} 
-      animate={{ opacity: 1, y: 0 }} 
+    <motion.section
+      id="services"
+      className="py-16 bg-white"
+      initial={{ opacity: 0, y: 50 }}
+      animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8 }}
     >
-      <h2 className="text-3xl font-bold text-center mb-8">Offered Services</h2>
-      <div className="container mx-auto">
+      <h2 className="text-4xl font-bold text-center text-indigo-700 mb-10">
+        Offered Services
+      </h2>
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {servicesData.map((service, index) => (
-          <div key={index} className="bg-white p-6 rounded-lg shadow-lg mb-4">
-            <h3 className="text-xl font-semibold">{service.title}</h3>
-            <p className="text-gray-600">{service.description}</p>
-          </div>
+          <motion.div
+            key={index}
+            className="bg-gray-50 p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2"
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: index * 0.15 }}
+          >
+            <h3 className="text-2xl font-semibold text-indigo-600 mb-3">
+              {service.title}
+            </h3>
+            <p className="text-gray-700 leading-relaxed">
+              {service.description}
+            </p>
+          </motion.div>
         ))}
       </div>
     </motion.section>

@@ -2,6 +2,13 @@ import { motion } from "framer-motion";
 
 const projectsData = [
   {
+    title: "Shop Website",
+    description: "Designed Full E-commerce site with Next.js and Tailwind CSS",
+    imageUrl: require("../assets/projectsImages/ShopEc.png"), 
+    githubUrl: "https://github.com/Asmaa63/Shop-Website",
+    liveUrl: "https://shop-website-ylh8-asjpj5745-asmaa-sharafs-projects.vercel.app/site",
+  },
+  {
     title: "Dashbord",
     description: "E-commerce Admin Dashboard built with Next.js, offering full management of products, orders, customers, and analytics.",
     imageUrl: require("../assets/projectsImages/dashbord.png"), 

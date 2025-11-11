@@ -42,7 +42,7 @@ const Home = () => {
         >
           <h1 className="text-4xl md:text-7xl font-extrabold">{fullText}</h1>
           <p className="mt-6 text-xl md:text-2xl font-light">
-            Front-End Developer (ReactJs)
+            Front-End Developer (NextJs , ReactJs)
           </p>
 
           {/* Social Media Links */}
@@ -60,7 +60,7 @@ const Home = () => {
 
           {/* Download CV Button */}
           <motion.a
-            href={require("./CV/Asmaa_Sharaf_Frontend_CV.pdf")}
+            href={require("./CV/Asmaa_Sharaf_NextJS_Developer_CV.pdf")}
             download
             className="mt-8 inline-block px-6 py-3 bg-gradient-to-r from-white to-indigo-400 text-indigo-600 font-semibold text-lg rounded-full shadow-md hover:from-indigo-100 transition-all duration-300"
             whileHover={{ scale: 1.05 }}
