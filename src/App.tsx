@@ -26,7 +26,7 @@ function App() {
           <Experience/>
           <Services/>
           <Projects/>
-          {/* <Certificates/> */}
+          <Certificates/>
           <Contact/>
           </>
         } />
@@ -38,10 +38,12 @@ function App() {
           </>
         }/>
         <Route path="/projects" element={<Projects />} />
+        <Route path="/Experience" element={<Experience/>} />
         <Route path="/skills" element={<Skills />} />
         <Route path="/services" element={<Services/>} />
         <Route path="/certificates" element={<Certificates />} />
         <Route path="/certificates/:id" element={<CertificateDetail/>}/>
+        <Route path="/Contact" element={<Contact/>} />
       </Routes>
       <Footer/>
     </Router>
